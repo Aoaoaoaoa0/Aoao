@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Таргетолог</title>
+
+<style>
+/* Основные настройки */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #222;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Шапка */
+header {
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    margin-left: 20px;
+    font-size: 15px;
+}
+
+/* Главный блок */
+main {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+main h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+main p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Кнопки */
+.button {
+    display: inline-block;
+    background: #222;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+}
+
+/* Услуги */
+section {
+    padding: 60px 10%;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.services {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service {
+    width: 220px;
+    padding: 25px;
+    border: 1px solid #eee;
+    border-radius: 5px;
+}
+
+.service h3 {
+    margin-bottom: 10px;
+}
+
+.service p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Обо мне */
+.about {
+    text-align: center;
+    background: #f7f7f7;
+}
+
+.about p {
+    max-width: 600px;
+    margin: auto;
+    color: #666;
+}
+
+/* Контакты */
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    margin-bottom: 20px;
+    color: #666;
+}
+
+.contact .button {
+    margin: 5px;
+}
+
+/* Подвал */
+footer {
+    padding: 20px;
+    text-align: center;
+    background: #f7f7f7;
+    color: #777;
+}
+
+/* Телефоны */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    main h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 45px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Шапка -->
+<header>
+    <div class="logo">TargetPro</div>
+
+    <nav>
+        <a href="#home">Главная</a>
+        <a href="#services">Услуги</a>
+        <a href="#about">Обо мне</a>
+        <a href="#contact">Контакты</a>
+    </nav>
+</header>
+
+<!-- Главная -->
+<main id="home">
+    <h1>Таргетированная реклама для вашего бизнеса</h1>
+    <p>Помогаю находить клиентов и увеличивать продажи.</p>
+    <a href="#contact" class="button">Связаться</a>
+</main>
+
+<!-- Услуги -->
+<section id="services">
+    <h2>Услуги</h2>
+
+    <div class="services">
+        <div class="service">
+            <h3>Настройка рекламы</h3>
+            <p>Запуск рекламных кампаний для бизнеса.</p>
+        </div>
+
+        <div class="service">
+            <h3>Анализ аудитории</h3>
+            <p>Поиск потенциальных клиентов.</p>
+        </div>
+
+        <div class="service">
+            <h3>Оптимизация</h3>
+            <p>Улучшение результатов рекламы.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Обо мне -->
+<section class="about" id="about">
+    <h2>Обо мне</h2>
+    <p>Занимаюсь настройкой рекламы и помогаю бизнесу привлекать новых клиентов.</p>
+</section>
+
+<!-- Контакты -->
+<section class="contact" id="contact">
+    <h2>Контакты</h2>
+    <p>Свяжитесь со мной для обсуждения проекта.</p>
+
+    <a href="https://t.me/yourusername" class="button">Telegram</a>
+    <a href="mailto:yourmail@example.com" class="button">Email</a>
+</section>
+
+<!-- Подвал -->
+<footer>
+    © 2026 TargetPro
+</footer>
+
+</body>
+</html>
